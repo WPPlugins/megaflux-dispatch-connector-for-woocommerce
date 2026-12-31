@@ -1,5 +1,5 @@
 === MegaFlux Dispatch Connector for WooCommerce ===
-Contributors: megadispatch
+Contributors: megadispatch2026
 Tags: shipping, delivery, logistics, courier, nigeria
 Requires at least: 6.5
 Requires PHP: 8.1
